@@ -190,6 +190,14 @@ Decrypt a PDF file.
 pdf-tool --decrypt --input <pdf-file.pdf> --output <new-pdf-decrypted.pdf>
 ```
 
+### `--info`
+Get some info about an input PDF file.
+
+```sh
+pdf-tool --info --input <pdf-file.pdf>
+```
+
+
 ### `--doc`
 View the documentation.
 
