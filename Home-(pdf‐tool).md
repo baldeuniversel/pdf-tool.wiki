@@ -19,9 +19,9 @@
 
 ## Overview
 
-`pdf-tool` (version 1.0.1) is a versatile Linux command-line utility designed to manipulate PDF files. With `pdf-tool`, you can <br /> 
+`pdf-tool` (version 1.0.2) is a versatile Linux command-line utility designed to manipulate PDF files. With `pdf-tool`, you can <br /> 
 perform a wide range of actions such as **compressing**, **rotating**, **numbering**, **concatenating**, **extracting**, **including**, <br />
-**excluding**, **encrypting**, **decrypting**, **bursting**, **stamping** ... PDF files.
+**excluding**, **encrypting**, **decrypting**, **bursting**, **stamping**, **getting info** ... PDF files.
 
 Once the package is installed, you can use the alias `pdftool` instead of `pdf-tool`.
 
@@ -65,6 +65,7 @@ The following actions are supported by `pdf-tool`:
 - `--burst`
 - `--encrypt`
 - `--decrypt`
+- `--info`
 - `--doc`
 - `--help`
 - `--version`
